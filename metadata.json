@@ -1,0 +1,5 @@
+{
+  "name": "AI YouTube Thumbnail Generator",
+  "description": "Generate compelling YouTube thumbnails in seconds. Just provide a video title and a headshot, and let AI create multiple eye-catching options for you to choose from.",
+  "requestFramePermissions": []
+}
